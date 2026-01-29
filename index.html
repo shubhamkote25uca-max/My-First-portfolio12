@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shubham Kote | Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #4f46e5;
+      --dark: #111827;
+      --light: #f9fafb;
+      --gray: #6b7280;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: var(--light);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: linear-gradient(135deg, #4f46e5, #6366f1);
+      color: white;
+      padding: 2rem;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    header p {
+      margin-top: 1rem;
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    header button {
+      margin-top: 2rem;
+      padding: 0.8rem 2rem;
+      border: none;
+      border-radius: 30px;
+      background: white;
+      color: var(--primary);
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    header button:hover {
+      transform: translateY(-3px);
+    }
+
+    section {
+      padding: 4rem 8%;
+    }
+
+    section h2 {
+      font-size: 2.2rem;
+      margin-bottom: 1.5rem;
+      position: relative;
+    }
+
+    section h2::after {
+      content: '';
+      width: 60px;
+      height: 4px;
+      background: var(--primary);
+      display: block;
+      margin-top: 0.5rem;
+      border-radius: 5px;
+    }
+
+    .about p {
+      max-width: 800px;
+      color: var(--gray);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .card {
+      background: white;
+      padding: 2rem;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      color: var(--gray);
+      font-size: 0.95rem;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #eef2ff;
+      color: var(--primary);
+      padding: 0.4rem 1rem;
+      border-radius: 20px;
+      margin: 0.3rem;
+      font-size: 0.9rem;
+    }
+
+    footer {
+      background: var(--dark);
+      color: #d1d5db;
+      text-align: center;
+      padding: 2rem 1rem;
+      margin-top: 3rem;
+    }
+
+    footer span {
+      color: white;
+      font-weight: 600;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header>
+    <div>
+      <h1>Hi, I'm Shubham Kote</h1>
+      <p>FY BCA (CS) Student | Frontend Developer | AI Engineer</p>
+      <button onclick="scrollToSection('about')">Know More</button>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I am Shubham Kote, a First Year Bachelor of Computer Applications (BCA) student in the Cognitive Systems department. 
+      I am passionate about technology, problem-solving, and building modern web applications. 
+      I enjoy learning new tools, experimenting with ideas, and participating in hackathons.
+    </p>
+  </section>
+
+  <!-- EDUCATION & ROLE -->
+  <section>
+    <h2>Education & Role</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Education</h3>
+        <p>FY BCA (Computer Science)</p>
+        <p>Department: Bachelor of Computer Applications</p>
+      </div>
+      <div class="card">
+        <h3>Current Role</h3>
+        <p>Student – Cognitive Systems</p>
+        <p>Exploring Web Development and Artificial Intelligence</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section>
+    <h2>Achievements</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Smart India Hackathon</h3>
+        <p>Actively participated and gained real-world problem-solving experience.</p>
+      </div>
+      <div class="card">
+        <h3>Inter-University Hackathon</h3>
+        <p>Collaborated with teams to build innovative technical solutions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>Frontend Development</span>
+      <span>Artificial Intelligence</span>
+      <span>Problem Solving</span>
+      <span>Team Collaboration</span>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 <span>Shubham Kote</span>. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({
+        behavior: 'smooth'
+      });
+    }
+  </script>
+
+</body>
+</html>
